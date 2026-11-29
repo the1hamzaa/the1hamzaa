@@ -1,6 +1,5 @@
-
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Muhammad Hamza — A work in progress, with plenty in progress." />
+  <img src="assets/hero.svg" width="100%" alt="Muhammad Hamza" />
 </div>
 
 <br/>
@@ -15,34 +14,25 @@
   but this might be a good place to start.
 </p>
 
-<br/>
+---
+
+## 01 — A FEW THINGS I'VE BEEN WORKING ON
+
+### Quran Baanto
+
+A mobile app built around making Quran distributions and collective Quran completion easier.
+
+[VISIT THE PROJECT ↗](https://quran-baanto.netlify.app/)
 
 ---
 
-### 01 / A FEW THINGS I'VE BEEN WORKING ON
+## 02 — THINGS THAT KEEP ME CURIOUS
 
-<table>
-  <tr>
-    <td width="100%">
-      <h3>Quran Baanto</h3>
-      A mobile app built around making Quran distributions and collective Quran completion easier.
+Software. Artificial intelligence. Creative technology. Storytelling. Design.
 
-      <br/><br/>
-
-      <a href="https://quran-baanto.netlify.app/">VISIT THE PROJECT ↗</a>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-### 02 / THINGS THAT KEEP ME CURIOUS
-
-Software, artificial intelligence, creative technology, storytelling, design, and pretty much anything that makes me stop and think:
+And pretty much anything that makes me stop and think:
 
 *"Wait, how does that work?"*
-
-<br/>
 
 ---
 
@@ -53,4 +43,3 @@ Software, artificial intelligence, creative technology, storytelling, design, an
 <p align="center">
   <sub>MUHAMMAD HAMZA · THE1HAMZAA</sub>
 </p>
-
